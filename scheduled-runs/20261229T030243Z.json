@@ -1,0 +1,38 @@
+{
+  "startedAt": "2026-12-29T03:02:38.057702+00:00",
+  "status": "completed",
+  "products": {
+    "snapshot": "2026-12-29T03:02:38+00:00",
+    "checkedDate": "2026-12-29",
+    "mode": "collected",
+    "timezone": "Asia/Singapore",
+    "scheduled": true,
+    "schedule": {
+      "enabled": true,
+      "staleAfterHours": 8,
+      "stale": false,
+      "hoursSinceSuccess": 7.823570261388889,
+      "lastSuccess": "2026-12-28T19:13:15.683674+00:00",
+      "lastRun": {
+        "status": "completed",
+        "finishedAt": "2026-12-28T19:13:15.683674+00:00",
+        "error": null
+      },
+      "backup": null
+    },
+    "sourceSuccess": 7,
+    "sourceTotal": 9,
+    "networkHalted": false
+  },
+  "media": {
+    "success": 5,
+    "total": 6
+  },
+  "backup": {
+    "status": "completed",
+    "folder": "/tmp/board-backups/20261229",
+    "files": 2,
+    "removed": []
+  },
+  "finishedAt": "2026-12-29T03:02:43.775253+00:00"
+}
